@@ -1,0 +1,66 @@
+ * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-color: gray;
+    }
+    .header {
+      margin-top: 15px;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      border: 1px solid #efefef;
+      height: 70px;
+      padding: 0 100px;
+    }
+    .header h3 {
+      color: #6e65c7;
+    }
+    .nav {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      background-color: blue;
+      color: white;
+      border-radius: 5px;
+      padding: 5px;
+      border: none;
+    }
+    .icon-bar {
+        display: none;
+    }
+
+    /* Responsive talet  */
+    @media screen and (min-width: 481px) and (max-width: 768px) {
+      body {
+        background-color: yellow;
+      }
+      .icon-bar {
+        display: block;
+        font-size: 40px;
+      }
+      .nav {
+        display: none;
+      }
+    }
+
+    /* Restponsive destop saml */
+    @media screen and (min-width: 769px) and (max-width: 1279px) {
+      body {
+        background-color: blue;
+      }
+    }
+
+    /* Responsive destop large  */
+    @media screen and (min-width: 1280px) {
+      body {
+        background-color: gray;
+      }
+    }

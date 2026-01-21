@@ -1,0 +1,131 @@
+.app {
+    width: calc(30%px - 26px);
+    height: 500px;
+    border: 1px solid black;
+}
+.heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+.opening {
+    background: var(--color-blue-6710, #6366F11A);
+    height: 28px;
+    width: 141px;
+    color: var(--color-blue-67, #6366F1);
+    padding: 8px 16px;
+    text-align: center;
+}
+.opening-h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+.heading p {
+    font-size: 20px;
+    font-weight: 300;
+    color: var(--color-azure-1575, #212529BF);
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    flex-wrap: wrap;
+}
+
+.header {
+    /* display: flex; */
+    background-color: #6c6dd2;
+    height: 200px;
+    color: white;
+}
+.top-sale {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    padding-right: 20px;
+}
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}
+.main-tile {
+    background-color: white;
+    padding: 0 20px;
+}
+
+.open {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.it {
+    background-color: #f0f0fe;
+    color: #9193f5;
+    text-align: center;
+    border-radius:5px ;
+    margin-top: 5px;
+    border: none;
+}
+.body p {
+    color: #828587;
+}
+
+.body-time {
+    display: flex;
+    justify-content: space-between;
+    color: #828587;
+    padding-bottom: 25px;
+}
+.body-money {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.money {
+    color: #6c6dd2;
+    font-size: 23px;
+}
+.view {
+    margin-top: 20px;
+    width: 100px;
+    height: 20px;
+    background-color: blue;
+    text-align: center;
+    color: white;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.end {
+    display: inline-block;
+    padding: 12px 24px;
+    color: #6366F1; 
+    border: 1px solid #6366F1; 
+    border-radius: 8px; 
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+@media screen and (max-width:768px) {
+    .app {
+        width: calc(50% - 26px);
+    }
+    
+}
+

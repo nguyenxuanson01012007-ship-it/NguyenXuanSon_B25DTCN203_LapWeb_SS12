@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    width: 100%;
+    height: 60px;
+    /* padding: 0px 350px; */
+    background-color: #0c64e5;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+}
+
+.header .container{
+    width: 1200px;
+    display: flex;
+    justify-content: space-between;
+}
+.seach {
+}
+.list-link {
+}
+.link {
+}
+.progress-container {
+}
+.my-learning {
+}
+.cource-recommend {
+}
+.icon-bar{
+    display: none;
+}
+
+.progress-container {
+    width: 300px;
+    height: 10px;
+    border: 1px solid #dadada;
+}
+.progress-value {
+}
+
+
+/* 0 - 480px: Smaller smartphones */
+@media screen and (max-width:480px){
+    .list-link, 
+    .seach{
+        display: none;
+    }
+    .icon-bar{
+        display: block;
+    }
+    .header{
+        padding: 0px 16px;
+    }
+}
+
+/* 481 - 768px: Tablets & larger smartpphones */
+@media screen and (min-width:481px)and (max-width:768px){
+.list-link, 
+    .seach{
+        display: none;
+    }
+    .icon-bar{
+        display: block;
+    }
+    .header{
+        padding: 0px 16px;
+    }
+
+}
+/* 769 - 1279px: Laptops, tablets landscape, small desktops */
+@media screen and (min-width:769px) and (max-width:1279px){
+
+}
+/* 1280px: Large desktops & monitors */
+@media screen and (min-width:1280px){
+
+}
